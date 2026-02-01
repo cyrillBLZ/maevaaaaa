@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>maevaaaa</title>
+    <style>
+        body {
+            background-color: #ffb6c1;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #b30059;
+        }
+
+        p {
+            font-size: 20px;
+            color: #800040;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 20px;
+        }
+
+        #yes {
+            background-color: #ff3366;
+            color: white;
+        }
+
+        #no {
+            background-color: #cccccc;
+            position: absolute;
+        }
+
+        video {
+            margin-top: 30px;
+            max-width: 90%;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Ma femme que j'aime plus que tout ❤️</h1>
+    <p> veux-tu etre ma valentine ? </p>
+
+    <button id="yes" onclick="yesClicked()">Oui  ️</button>
+    <button id="no" onmouseover="moveNo()">Non </button>
+
+    <script>
+        function yesClicked() {
+            document.body.innerHTML = `
+                <h1>Je t’aime maeva ❤️</h1>
+                <p>je te fais plein de bisous mon ange </p>
+
+                <video controls autoplay>
+                    <source src="Love me.mp4" type="video/mp4">
+                    Ton navigateur ne supporte pas la vidéo.
+                </video>
+            `;
+        }
+
+        function moveNo() {
+            const x = Math.random() * (window.innerWidth - 120);
+            const y = Math.random() * (window.innerHeight - 120);
+            const noBtn = document.getElementById("no");
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
